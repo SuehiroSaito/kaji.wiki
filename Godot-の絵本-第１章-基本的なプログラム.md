@@ -1,3 +1,5 @@
+[[『Godot の絵本』]]| 第１章 基本的なプログラム
+
 ## I'm waiting for Godot. En attendant Godot
 Godot(開発アプリ)を起動してください。  
 画面にラベルを貼り付け、そこに、  
