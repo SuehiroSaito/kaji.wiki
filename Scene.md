@@ -1,4 +1,4 @@
 https://docs.godotengine.org/ja/4.x/classes/class_node.html
 
-Goto 基本オブジェクト
+Goto 基本オブジェクト  
 用途 場面、台座
