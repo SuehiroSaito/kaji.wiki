@@ -3,7 +3,7 @@ Label ノードが画面に表示されているという前提
 `
 extends Label
 
-#列挙型用意
+#列挙型用意  
 enum UnitType { UNIT_NEUTRAL, UNIT_ENEMY, UNIT_ALLY }  
 enum Named { THING_1, THING_2, ANOTHER_THING = -1 }  
 
