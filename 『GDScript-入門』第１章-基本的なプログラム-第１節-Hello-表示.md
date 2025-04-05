@@ -1,6 +1,6 @@
-[[『GDScript の入門』]]  
-[[『GDScript の入門』第１章 基本的なプログラム]]  
-[[『GDScript の入門』第１章 基本的なプログラム 第１節 Hello 表示]]  
+[[『GDScript 入門』]]  
+[[『GDScript 入門』第１章 基本的なプログラム]]  
+[[『GDScript 入門』第１章 基本的なプログラム 第１節 Hello 表示]]  
 
 ## 第１節 Hello 表示
 Godot(開発アプリ)を起動してください。  
