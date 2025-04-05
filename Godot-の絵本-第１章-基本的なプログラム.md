@@ -3,7 +3,7 @@
 ## I'm waiting for Godot. En attendant Godot
 Godot(開発アプリ)を起動してください。  
 画面にラベルを貼り付け、そこに、  
-I'm waiting for Godot.  
+Hello
 と表示をしましょう。  
 
 (執筆中)
@@ -21,31 +21,14 @@ I'm waiting for Godot.
 「＋」を押すと、「Node を新規作成」画面が開きます。検索で、L を入れて、
 Label 探してください。見つかったら、それをクリックします。
 
-![image](https://github.com/user-attachments/assets/d2d14beb-ea86-406c-879a-73880a39974c)
+<img src="https://github.com/user-attachments/assets/d2d14beb-ea86-406c-879a-73880a39974c" width="300">
 
-<img src="https://github.com/user-attachments/assets/d2d14beb-ea86-406c-879a-73880a39974c" width="200">
-
-
-　画面が、2D 作成画面に変更し、画面にラベルが登場します。右の方に
-「インスペクター」(プロパティ画面)があり、そこで、ラベルの文字を変更でき
-ます。「text」を書かれているところの真下の枠に、hello と入れてください。
+　画面が、2D 作成画面に変更し、画面にラベルが登場します。右の方に「インスペクター」(プロパティ画面)があり、そこで、ラベルの文字を変更できます。「text」を書かれているところの真下の枠に、hello と入れてください。
 自動的に、作成画面の方のラベルに、hello と表示されます。
 
 画像 hello 入力
-https://x.com/HomeWorkMail/status/1903829913649766512
+<img src="https://github.com/user-attachments/assets/221bc689-6411-4258-98ef-fe4dd193953c" width="300">
 
-　実行しましょう。画面右上に実行をそ表している三角ボタンがあます。それを
-クリックします。問い合わせ画面が出たら、デフォルトで継続してください。
+　実行しましょう。画面右上に実行を表している三角ボタンがあます。それをクリックします。問い合わせ画面が出たら、デフォルトで継続してください。
 
 　ゲーム実行画面が表示され、左上に hello と表示されます。
-
-　今日は、ここまです。窓を閉じて終了してください。
-
-☆ここは、かじる損なうな。
-
-　慣れるまで、デフォルトを利用
-
-
-
-
-![image](https://github.com/user-attachments/assets/7f8d23e9-5973-46ec-8876-a94ff2ffde01)
