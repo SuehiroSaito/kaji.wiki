@@ -1,8 +1,8 @@
 『Python の絵本』を参考に、著作権に違反せずに、『GDScript 入門』を執筆してきます。
 GDScript は、Godot 専用のスプリクト言語です。ここでは、Godot の説明は最小限として、GDScript 言語を説明していきます。
 
-- [[GDScript の勉強をはじめる前に]]
-- [[GDScript 入門 第１章 基本的なプログラム]]
+- [[『GDScript 入門』GDScript の勉強をはじめる前に]]
+- [[『GDScript 入門』第１章 基本的なプログラム]]
 
 ##『Python の絵本』とは  
 https://amzn.asia/d/1hwYekE  
