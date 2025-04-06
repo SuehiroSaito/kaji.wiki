@@ -1,6 +1,6 @@
 Label ノードが画面に表示されているという前提
 
-`
+```
 extends Label
 
 #列挙型用意  
@@ -40,4 +40,4 @@ func _ready() -> void:
 	var v2 = Vector2(1, 2)
 	var v3 = Vector3(1, 2, 3)
 
-`
+```
